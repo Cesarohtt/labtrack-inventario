@@ -1,0 +1,9 @@
+# Credenciales locales (nunca se suben)
+app/config/config.php
+iteraciones/*/codigo/**/config/config.php.local
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
