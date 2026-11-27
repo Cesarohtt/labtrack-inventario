@@ -1,0 +1,157 @@
+/*
+ * LabInventory - estilos propios (complementan a Bootstrap 5.3).
+ * Los colores usan variables de Bootstrap, así funcionan en modo claro y oscuro.
+ */
+
+:root {
+  --app-radius: 0.75rem;
+}
+
+body {
+  background-color: var(--bs-tertiary-bg);
+}
+
+/* Tarjetas */
+.card {
+  border-radius: var(--app-radius);
+  border-color: var(--bs-border-color-translucent);
+}
+
+.card-header:first-child {
+  border-radius: var(--app-radius) var(--app-radius) 0 0;
+}
+
+.card-footer:last-child {
+  border-radius: 0 0 var(--app-radius) var(--app-radius);
+}
+
+/* Tarjetas de resumen */
+.stat-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  font-size: 1.35rem;
+}
+
+.min-w-0 {
+  min-width: 0;
+}
+
+/* Tablas */
+.table > thead th {
+  background-color: var(--bs-tertiary-bg);
+  color: var(--bs-secondary-color);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.table > :not(caption) > * > * {
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
+}
+
+.table-sm > :not(caption) > * > * {
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+}
+
+.text-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Encabezados ordenables */
+.sort-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.sort-link i {
+  font-size: 0.75rem;
+  opacity: 0.45;
+}
+
+.sort-link:hover,
+.sort-link:focus-visible,
+.sort-link.active {
+  color: var(--bs-primary-text-emphasis);
+}
+
+.sort-link.active i {
+  opacity: 1;
+}
+
+/* Estado vacío */
+.empty-state > i {
+  font-size: 3rem;
+}
+
+/* Lista de detalles */
+.detail-list dt,
+.detail-list dd {
+  padding-bottom: 0.6rem;
+  margin-bottom: 0.6rem;
+  border-bottom: 1px solid var(--bs-border-color-translucent);
+}
+
+.detail-list dt:nth-last-of-type(1),
+.detail-list dd:last-of-type {
+  border-bottom: 0;
+  margin-bottom: 0;
+}
+
+/* Código SQL */
+.sql-code {
+  background-color: var(--bs-tertiary-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  color: var(--bs-emphasis-color);
+}
+
+/* Barra de navegación en modo oscuro: tono menos saturado */
+[data-bs-theme="dark"] .navbar.bg-primary {
+  background-color: #10294f !important;
+}
+
+[data-bs-theme="dark"] body {
+  background-color: #15181b;
+}
+
+/* Botón de tema dentro del navbar */
+#themeToggle {
+  text-decoration: none;
+}
+
+/* Accesibilidad: enlace "saltar al contenido" por encima del navbar fijo */
+.skip-link {
+  z-index: 1100;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Impresión: solo el contenido */
+@media print {
+  .navbar,
+  footer,
+  .btn,
+  .pagination,
+  form[role="search"] {
+    display: none !important;
+  }
+
+  .card {
+    border: 0;
+    box-shadow: none !important;
+  }
+}
