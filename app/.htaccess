@@ -1,0 +1,16 @@
+# ---------------------------------------------------------------
+#  LabInventory - configuración de Apache (XAMPP)
+# ---------------------------------------------------------------
+
+# No listar el contenido de las carpetas
+Options -Indexes
+DirectoryIndex index.php
+
+# Bloquear archivos que nunca deben descargarse desde el navegador
+<FilesMatch "\.(sql|md|log|ini|bak|sh|dist)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header unset X-Powered-By
+</IfModule>
