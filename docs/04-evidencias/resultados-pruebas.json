@@ -1,0 +1,87 @@
+[
+ [
+  "Listado muestra registros",
+  true,
+  "10 filas en la página 1"
+ ],
+ [
+  "Paginación conserva filtros",
+  true,
+  "4 enlaces; conservan ['tipo=escritorio', 'estado=operativo']"
+ ],
+ [
+  "SQLi en búsqueda no devuelve todo",
+  true,
+  "0 filas con ' OR 1=1 --"
+ ],
+ [
+  "Advertencia cuando la búsqueda no tiene resultados",
+  true,
+  "alert-warning: 1"
+ ],
+ [
+  "Tema oscuro se aplica y se conserva al navegar",
+  true,
+  "dark -> dark"
+ ],
+ [
+  "Validación en cliente bloquea el envío vacío",
+  true,
+  "7 campos inválidos"
+ ],
+ [
+  "Validación en servidor muestra errores",
+  true,
+  "9 mensajes de error"
+ ],
+ [
+  "Crear registro muestra mensaje de éxito",
+  true,
+  "http://localhost/final/ver.php?id=121"
+ ],
+ [
+  "XSS: el script guardado se muestra como texto",
+  true,
+  "escapado visible=True, diálogos JS: []"
+ ],
+ [
+  "Número de inventario duplicado se rechaza con mensaje",
+  true,
+  "4 mensajes"
+ ],
+ [
+  "Editar registro muestra éxito",
+  true,
+  "http://localhost/final/ver.php?id=1"
+ ],
+ [
+  "Eliminar pide confirmación en modal y elimina",
+  true,
+  "http://localhost/final/index.php"
+ ],
+ [
+  "Vista con resultado del JOIN",
+  true,
+  "16 filas"
+ ],
+ [
+  "Idioma inglés se conserva al navegar",
+  true,
+  "lang=en"
+ ],
+ [
+  "Sin textos en español con el idioma inglés",
+  false,
+  "{\"mantenimientos.php\": [\"'operativo' … Actualización de sistema operativo y controladores\\tSofía Gu\", \"'Actualización' … puter Lab 1\\t2\\tPreventive\\tActualización de sistema operativo y c\"]}"
+ ],
+ [
+  "Responsivo en teléfono (menú colapsado, sin desbordamiento horizontal)",
+  true,
+  "toggler=1, desborda=False"
+ ],
+ [
+  "POST sin token CSRF es rechazado",
+  true,
+  "HTTP 200"
+ ]
+]

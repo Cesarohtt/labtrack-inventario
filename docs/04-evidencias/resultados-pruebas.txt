@@ -1,0 +1,19 @@
+PASA  | Listado muestra registros | 10 filas en la página 1
+PASA  | Paginación conserva filtros | 4 enlaces; conservan ['tipo=escritorio', 'estado=operativo']
+PASA  | SQLi en búsqueda no devuelve todo | 0 filas con ' OR 1=1 --
+PASA  | Advertencia cuando la búsqueda no tiene resultados | alert-warning: 1
+PASA  | Tema oscuro se aplica y se conserva al navegar | dark -> dark
+PASA  | Validación en cliente bloquea el envío vacío | 7 campos inválidos
+PASA  | Validación en servidor muestra errores | 9 mensajes de error
+PASA  | Crear registro muestra mensaje de éxito | http://localhost/final/ver.php?id=121
+PASA  | XSS: el script guardado se muestra como texto | escapado visible=True, diálogos JS: []
+PASA  | Número de inventario duplicado se rechaza con mensaje | 4 mensajes
+PASA  | Editar registro muestra éxito | http://localhost/final/ver.php?id=1
+PASA  | Eliminar pide confirmación en modal y elimina | http://localhost/final/index.php
+PASA  | Vista con resultado del JOIN | 16 filas
+PASA  | Idioma inglés se conserva al navegar | lang=en
+FALLA | Sin textos en español con el idioma inglés | {"mantenimientos.php": ["'operativo' … Actualización de sistema operativo y controladores\tSofía Gu", "'Actualización' … puter Lab 1\t2\tPreventive\tActualización de sistema operativo y c"]}
+PASA  | Responsivo en teléfono (menú colapsado, sin desbordamiento horizontal) | toggler=1, desborda=False
+PASA  | POST sin token CSRF es rechazado | HTTP 200
+
+16/17 pruebas pasan
